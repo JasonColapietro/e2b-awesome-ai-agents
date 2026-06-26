@@ -5210,6 +5210,28 @@ General purpose
 
 </details>
 
+## [Suede Labs AI](https://suedeai.ai)
+Agent-commerce infrastructure for creator-owned media
+
+<details>
+
+### Category
+Agent commerce, Programmable IP
+
+### Description
+- Creator ownership infrastructure for the AI media era: proof of creation, rights metadata, programmable licenses, and royalty routing for AI-native media.
+- Exposes x402 and ACP-compatible commerce endpoints that autonomous agents call to discover, license, pay for, and settle against rights-backed media.
+- Payment rails span credits, Stripe, Base, and Solana; public x402 endpoints run on Base mainnet.
+- Each registered work gets a portable, checkable record of ownership and provenance (Rights Passport), readable by other systems and agents.
+- Infrastructure, not a single app — AI music generation is one media use case inside the broader programmable IP layer that also covers vocals, sound, images, and video.
+
+### Links
+- [Website](https://suedeai.ai)
+- [Docs](https://github.com/Suede-AI/suede-docs)
+- [GitHub](https://github.com/Suede-AI)
+
+</details>
+
 ## [Superluminal](https://superluminal.dev)
 AI copilot to your product's data dashboard
 
